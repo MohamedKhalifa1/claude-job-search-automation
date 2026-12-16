@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Job-search skill helper CLI (Python 3.9+, standard library only; zoneinfo needs the tzdata package on Windows).
+"""Job-search skill helper CLI (Python 3.10+, standard library only; zoneinfo needs the tzdata package on Windows).
 
     python jobsearch.py <command> --help
 

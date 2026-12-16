@@ -42,7 +42,7 @@ Everything it says has to trace back to evidence: your documents, your repos, th
 
 ## Installation
 
-Requirements: Python 3.9+ (standard library only). On Windows also run `pip install tzdata` (IANA time zones).
+Requirements: Python 3.10+ (standard library only). On Windows also run `pip install tzdata` (IANA time zones).
 
 **Claude Code - as a plugin (recommended)**
 ```bash
@@ -145,7 +145,7 @@ python -m unittest discover -s tests -v
 python tools/validate_skill.py --scan      # skill structure + secrets/personal-data scan
 ```
 
-CI runs both on Linux, macOS and Windows with Python 3.9 and 3.12. What was tested, how, and what was not: [docs/VALIDATION.md](docs/VALIDATION.md). Scenario coverage: [tests/scenarios/](tests/scenarios/README.md).
+CI runs both on Linux, macOS and Windows with Python 3.10 and 3.13. What was tested, how, and what was not: [docs/VALIDATION.md](docs/VALIDATION.md). Scenario coverage: [tests/scenarios/](tests/scenarios/README.md).
 
 ## Limitations
 

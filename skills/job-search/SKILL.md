@@ -2,7 +2,7 @@
 name: job-search
 description: Runs an evidence-based job search for any profession and country - profile intake from a CV, GitHub or job description; live job discovery with listing verification and location/work-authorization eligibility; transparent fit scoring; truthful CV and cover-letter tailoring; approval-gated applications; an application tracker; time-boxed sessions and recurring schedules; interview preparation. Use when the user wants to find jobs, decide which roles to target, assess fit for a vacancy, tailor a CV/resume or cover letter, fill or track job applications, review a GitHub portfolio for job hunting, plan or schedule job-search sessions, or prepare for a job interview.
 license: MIT
-compatibility: Needs Python 3.9+ (standard library; on Windows also `pip install tzdata`) and web search/fetch for live discovery. Browser automation, schedulers and email/calendar connectors are optional and detected at runtime.
+compatibility: Needs Python 3.10+ (standard library; on Windows also `pip install tzdata`) and web search/fetch for live discovery. Browser automation, schedulers and email/calendar connectors are optional and detected at runtime.
 metadata:
   version: "1.0.0"
   repository: https://github.com/MohamedKhalifa1/claude-job-search-automation
