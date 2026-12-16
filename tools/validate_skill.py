@@ -62,7 +62,7 @@ def parse_frontmatter(text: str) -> tuple[dict, str, list[str]]:
 def validate() -> list[str]:
     errors = []
     skill_md = SKILL / "SKILL.md"
-    text = skill_md.read_text(encoding="utf-8")
+    text = skill_md.read_text(encoding="utf-8").replace("\r\n", "\n")   # tolerate CRLF checkouts
     fm, body, errs = parse_frontmatter(text)
     errors += errs
     name, desc = fm.get("name", ""), fm.get("description", "")
