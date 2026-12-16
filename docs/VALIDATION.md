@@ -16,7 +16,7 @@ Date: 2026-12-16. Environment: Windows 11, Python 3.11.4 with tzdata 2023.3, Cla
 | Text, sources, verification, docs (`test_textcheck_sources_verify.py`) | injection and zero-width detection; scam patterns; unsupported-claim detection; all eight feed parsers; a failing source does not abort a fetch; ATS API URL mapping; expired JSON-LD; closure phrases; blocked sites = unverifiable; injection in fetched pages; .docx round-trip; portfolio vendored-file exclusion; empty repositories |
 | CLI and structure (`test_cli_and_structure.py`) | skill frontmatter/links/ToC rules; repository secrets/personal-data scan; end-to-end CLI in a subprocess (init, validate, listing add + dedupe, submission refusal, limit refusal, application folder); tracker import; session lifecycle; `check-claims` exit code; example configs validate |
 
-CI (`.github/workflows/ci.yml`) runs the same on Ubuntu, macOS and Windows with Python 3.10 and 3.13. **Run 49818020162 on commit 3 of main: all 6 jobs passed** (the first run failed only because Python 3.9 is no longer available on ubuntu-latest; the matrix moved to 3.10/3.13).
+CI (`.github/workflows/ci.yml`) runs the same on Ubuntu and Windows with Python 3.10 and 3.13, and on macOS with 3.13. **Run 49818020162 on commit 3 of main: all 6 jobs passed** (the first run failed only because Python 3.9 is no longer available on ubuntu-latest; the matrix moved to 3.10/3.13).
 
 ## 2. Live pilot (initial test case: Egypt-based ML engineer)
 
