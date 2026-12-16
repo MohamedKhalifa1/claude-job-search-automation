@@ -1,0 +1,26 @@
+{
+  "_comment": "Example persona: AI/ML engineer in Cairo, ~2 years experience, open to KSA/UAE relocation and remote roles that accept Egypt. 45-minute sessions Sun-Thu at 19:00 Cairo time.",
+  "candidate": {
+    "home_country": "EG", "home_city": "Cairo", "timezone": "Africa/Cairo",
+    "work_authorizations": ["EG"], "citizenships": ["EG"], "needs_sponsorship_elsewhere": true,
+    "willing_to_relocate_to": ["SA", "AE"], "career_start": "2024-07",
+    "languages": {"ar": "native", "en": "professional"}
+  },
+  "targets": {
+    "titles": ["AI Engineer", "LLM Engineer", "Machine Learning Engineer", "AI Backend Engineer", "Python Backend Engineer"],
+    "title_keywords": ["GenAI", "LLM", "RAG"],
+    "title_exclude": ["intern", "principal", "staff", "director", "head of", "sales"],
+    "seniority": ["junior", "mid"]
+  },
+  "compensation": {"currency": "USD", "monthly_floor": {"home": 1200, "relocation": 4000, "remote": 2500},
+                   "fx_to_target": {"EGP": 0.0204, "SAR": 0.2667, "AED": 0.2723}},
+  "mode": "prepare_review",
+  "limits": {"max_jobs_reviewed_per_session": 25, "max_applications_prepared_per_session": 3,
+             "max_submissions_per_day": 3, "max_submissions_per_week": 10, "week_starts_on": "sun"},
+  "session": {"minutes": 45},
+  "schedule": {"enabled": true, "timezone": "Africa/Cairo", "frequency": "weekdays",
+               "days": ["sun", "mon", "tue", "wed", "thu"], "start": "19:00", "minutes": 45, "backend": "claude-code-cron"},
+  "sources": {"remotive_categories": ["artificial-intelligence", "software-development"],
+              "himalayas_queries": ["AI engineer", "machine learning engineer", "LLM engineer"],
+              "remoteok_tags": ["ai", "llm"]}
+}

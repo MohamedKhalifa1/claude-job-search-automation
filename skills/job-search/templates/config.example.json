@@ -1,0 +1,77 @@
+{
+  "_comment": "Starter config. Every key is optional; see reference/onboarding.md for meanings. Codes: ISO-2 countries (EG, DE, US) or regions (GCC, EU, EMEA, MENA, LATAM, APAC).",
+  "schema_version": 1,
+  "candidate": {
+    "home_country": "",
+    "home_city": "",
+    "timezone": "",
+    "work_authorizations": [],
+    "citizenships": [],
+    "needs_sponsorship_elsewhere": true,
+    "willing_to_relocate_to": [],
+    "relocate_within_country": true,
+    "career_start": "",
+    "years_experience": null,
+    "languages": {}
+  },
+  "targets": {
+    "titles": [],
+    "title_keywords": [],
+    "title_exclude": [],
+    "seniority": [],
+    "employment_types": ["full-time"],
+    "arrangements": ["remote", "hybrid", "onsite"],
+    "industries_prefer": [],
+    "industries_avoid": [],
+    "companies_avoid": [],
+    "dealbreakers": []
+  },
+  "compensation": {
+    "currency": "USD",
+    "monthly_floor": {"home": null, "relocation": null, "remote": null},
+    "fx_to_target": {}
+  },
+  "mode": "search_only",
+  "limits": {
+    "max_jobs_reviewed_per_session": 25,
+    "max_applications_prepared_per_session": 3,
+    "max_submissions_per_day": 3,
+    "max_submissions_per_week": 10,
+    "week_starts_on": "mon"
+  },
+  "authorization_policy": {
+    "submit_requires_per_application_approval": true,
+    "auto_submit_allowed": false,
+    "auto_submit_min_class": "strong",
+    "auto_submit_portals": [],
+    "granted": null,
+    "allowed_profile_fields": ["name", "email", "phone", "city", "country", "linkedin", "github", "portfolio"],
+    "never_share": ["national_id", "passport_number", "date_of_birth", "bank_details", "religion", "marital_status", "health", "current_salary"]
+  },
+  "session": {
+    "minutes": 45,
+    "allocation": {"discover": 0.20, "verify_rank": 0.25, "prepare": 0.40, "track_report": 0.15},
+    "wrapup_reserve_minutes": 5
+  },
+  "schedule": {
+    "enabled": false,
+    "timezone": "",
+    "frequency": "weekdays",
+    "days": ["mon", "tue", "wed", "thu", "fri"],
+    "start": "19:00",
+    "minutes": 45,
+    "backend": "manual"
+  },
+  "sources": {
+    "max_age_days": 30,
+    "remotive_categories": [],
+    "remoteok_tags": [],
+    "himalayas_queries": [],
+    "greenhouse_boards": [],
+    "lever_companies": [],
+    "ashby_boards": [],
+    "workable_accounts": [],
+    "smartrecruiters_companies": []
+  },
+  "notifications": {"session_report_file": true, "email_draft": false}
+}

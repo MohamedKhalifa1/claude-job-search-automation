@@ -1,0 +1,13 @@
+{
+  "name": "job-search-automation",
+  "description": "Evidence-based job search: discovery, eligibility, fit scoring, truthful CV tailoring, approval-gated applications, tracking, time-boxed sessions and schedules.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Mohamed Khalifa",
+    "url": "https://github.com/MohamedKhalifa1"
+  },
+  "homepage": "https://github.com/MohamedKhalifa1/claude-job-search-automation",
+  "repository": "https://github.com/MohamedKhalifa1/claude-job-search-automation",
+  "license": "MIT",
+  "keywords": ["job-search", "career", "resume", "cv", "cover-letter", "applications", "scheduling"]
+}

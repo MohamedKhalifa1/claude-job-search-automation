@@ -1,0 +1,20 @@
+{
+  "_comment": "Example persona: marketing manager in Sao Paulo seeking remote roles open to Brazil/LATAM, contract accepted. Mon/Wed/Fri 45-minute sessions; authorised to submit on two ATS portals with per-application confirmation.",
+  "candidate": {
+    "home_country": "BR", "home_city": "Sao Paulo", "timezone": "America/Sao_Paulo",
+    "work_authorizations": ["BR"], "willing_to_relocate_to": [], "career_start": "2017-03",
+    "languages": {"pt": "native", "en": "fluent", "es": "professional"}
+  },
+  "targets": {
+    "titles": ["Marketing Manager", "Growth Marketing Manager", "Product Marketing Manager", "Lifecycle Marketing Manager"],
+    "title_exclude": ["intern", "coordinator", "VP"],
+    "seniority": ["senior"], "employment_types": ["full-time", "contract"], "arrangements": ["remote"]
+  },
+  "compensation": {"currency": "USD", "monthly_floor": {"home": null, "relocation": null, "remote": 4500}},
+  "mode": "authorized_apply",
+  "authorization_policy": {"submit_requires_per_application_approval": true, "auto_submit_allowed": false},
+  "limits": {"max_applications_prepared_per_session": 2, "max_submissions_per_day": 2, "max_submissions_per_week": 6},
+  "session": {"minutes": 45},
+  "schedule": {"enabled": true, "timezone": "America/Sao_Paulo", "frequency": "custom", "days": ["mon", "wed", "fri"], "start": "08:30", "minutes": 45},
+  "sources": {"remotive_categories": ["marketing"], "himalayas_queries": ["marketing manager"]}
+}

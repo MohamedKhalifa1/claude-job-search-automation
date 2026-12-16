@@ -1,0 +1,22 @@
+# Personal job-search data must never be committed
+.job-search/
+job-search-data/
+*.pdf
+*.docx
+*.doc
+tracker.csv
+config.json
+!skills/job-search/templates/config.example.json
+!examples/configs/*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

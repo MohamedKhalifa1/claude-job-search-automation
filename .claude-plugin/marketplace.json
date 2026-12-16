@@ -1,0 +1,21 @@
+{
+  "name": "job-search-automation",
+  "owner": {
+    "name": "Mohamed Khalifa",
+    "url": "https://github.com/MohamedKhalifa1"
+  },
+  "metadata": {
+    "description": "Reusable job-search and application automation skill for Claude"
+  },
+  "plugins": [
+    {
+      "name": "job-search-automation",
+      "source": "./",
+      "description": "Evidence-based job search: discovery, eligibility, fit scoring, truthful CV tailoring, approval-gated applications, tracking, time-boxed sessions and schedules.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["job-search", "career", "resume", "applications"],
+      "category": "productivity"
+    }
+  ]
+}

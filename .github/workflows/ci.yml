@@ -1,0 +1,22 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.9", "3.12"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Time-zone data (needed on Windows)
+        run: python -m pip install tzdata
+      - name: Unit and CLI tests
+        run: python -m unittest discover -s tests -v
+      - name: Skill structure + secrets scan
+        run: python tools/validate_skill.py --scan

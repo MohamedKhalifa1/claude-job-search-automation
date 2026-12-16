@@ -1,0 +1,20 @@
+{
+  "_comment": "Example persona: registered nurse in Hamburg with EU work rights, on-site roles only, will relocate within Germany or to the Netherlands. Search-only weekly review on Saturday mornings.",
+  "candidate": {
+    "home_country": "DE", "home_city": "Hamburg", "timezone": "Europe/Berlin",
+    "work_authorizations": ["EU"], "needs_sponsorship_elsewhere": true,
+    "willing_to_relocate_to": ["NL"], "relocate_within_country": true, "career_start": "2019-10",
+    "languages": {"de": "native", "en": "professional", "nl": "basic"}
+  },
+  "targets": {
+    "titles": ["Registered Nurse", "Gesundheits- und Krankenpfleger", "Pflegefachkraft", "ICU Nurse", "Intensivpfleger"],
+    "title_exclude": ["Ausbildung", "Praktikum", "Pflegedienstleitung"],
+    "seniority": ["mid"], "arrangements": ["onsite"],
+    "dealbreakers": ["permanent night shifts"]
+  },
+  "compensation": {"currency": "EUR", "monthly_floor": {"home": 3600, "relocation": 3800, "remote": null}},
+  "mode": "search_only",
+  "session": {"minutes": 120, "allocation": {"discover": 0.35, "verify_rank": 0.45, "prepare": 0.0, "track_report": 0.20}},
+  "schedule": {"enabled": true, "timezone": "Europe/Berlin", "frequency": "weekly", "days": ["sat"], "start": "10:00", "minutes": 120},
+  "sources": {}
+}
